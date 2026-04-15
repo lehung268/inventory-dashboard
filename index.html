@@ -45,6 +45,7 @@
       border-radius: 14px;
       padding: 20px;
       box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+      margin-bottom: 20px;
     }
 
     .info {
@@ -58,6 +59,41 @@
       border: none;
       border-radius: 12px;
       overflow: hidden;
+    }
+
+    .data-box {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .data-meta h3 {
+      margin-bottom: 10px;
+      font-size: 22px;
+      color: #0f172a;
+    }
+
+    .data-meta p {
+      margin-bottom: 6px;
+      color: #475569;
+      line-height: 1.6;
+    }
+
+    .download-btn {
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      padding: 14px 22px;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.2s ease;
+    }
+
+    .download-btn:hover {
+      background: #1d4ed8;
     }
 
     footer {
@@ -79,6 +115,11 @@
       .dashboard-frame {
         height: 600px;
       }
+
+      .data-box {
+        flex-direction: column;
+        align-items: flex-start;
+      }
     }
   </style>
 </head>
@@ -93,7 +134,7 @@
       <div class="info">
         <h2 style="margin-bottom: 10px;">Tổng quan</h2>
         <p>
-          Đây là trang dashboard tồn kho của Transimex,
+          Đây là trang dashboard tồn kho của Transimex.
           Quản lý có thể theo dõi số liệu tổng nhập, tổng xuất, tổng tồn cuối,
           top mã hàng tồn kho nhiều nhất và các biểu đồ chi tiết theo ngày.
         </p>
@@ -106,10 +147,29 @@
         allowfullscreen="true">
       </iframe>
     </div>
+
+    <div class="card">
+      <div class="data-box">
+        <div class="data-meta">
+          <h3>File dữ liệu tồn cuối ngày</h3>
+          <p><strong>Tên file:</strong> inventory_latest.csv</p>
+          <p><strong>Mô tả:</strong> Dữ liệu tồn kho cuối ngày để quản lý tải về trực tiếp.</p>
+          <p><strong>Cập nhật:</strong> Mỗi ngày bạn chỉ cần thay file CSV mới.</p>
+        </div>
+
+        <a
+          class="download-btn"
+          href="./inventory_latest.csv"
+          target="_blank"
+          download>
+          Tải file CSV mới nhất
+        </a>
+      </div>
+    </div>
   </div>
 
   <footer>
-    © 2026 Dashboard tồn kho | Power BI Embedded
+    © 2026 Dashboard tồn kho | GitHub Pages
   </footer>
 </body>
 </html>
