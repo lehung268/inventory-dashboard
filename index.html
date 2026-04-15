@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Báo Cáo Tồn Kho Của Transimex</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f7fb;
+      color: #222;
+    }
+
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 20px 40px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    header h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 15px;
+      color: #cbd5e1;
+    }
+
+    .container {
+      width: 95%;
+      max-width: 1400px;
+      margin: 30px auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    }
+
+    .info {
+      margin-bottom: 20px;
+      line-height: 1.7;
+    }
+
+    .dashboard-frame {
+      width: 100%;
+      height: 800px;
+      border: none;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #666;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 16px 20px;
+      }
+
+      header h1 {
+        font-size: 22px;
+      }
+
+      .dashboard-frame {
+        height: 600px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DASHBOARD BÁO CÁO TỒN KHO CỦA TRANSIMEX</h1>
+    <p>Theo dõi tình hình nhập - xuất - tồn kho hằng ngày</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <div class="info">
+        <h2 style="margin-bottom: 10px;">Tổng quan</h2>
+        <p>
+          Đây là trang dashboard tồn kho của Transimex,
+          Quản lý có thể theo dõi số liệu tổng nhập, tổng xuất, tổng tồn cuối,
+          top mã hàng tồn kho nhiều nhất và các biểu đồ chi tiết theo ngày.
+        </p>
+      </div>
+
+      <iframe
+        class="dashboard-frame"
+        title="Bao_Cao_Tot_Nghiep"
+        src="https://app.powerbi.com/reportEmbed?reportId=233a850d-6b7b-4c8d-bd27-fa77d2996106&autoAuth=true&embeddedDemo=true"
+        allowfullscreen="true">
+      </iframe>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 Dashboard tồn kho | Power BI Embedded
+  </footer>
+</body>
+</html>
